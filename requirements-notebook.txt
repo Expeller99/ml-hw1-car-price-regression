@@ -1,0 +1,7 @@
+-r requirements.txt
+matplotlib
+seaborn
+ydata-profiling
+phik
+jupyter
+setuptools<81
