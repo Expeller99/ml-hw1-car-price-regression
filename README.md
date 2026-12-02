@@ -2,7 +2,7 @@
 
 ДЗ 1 (pro) по машинному обучению: линейная регрессия, pickle и Streamlit-приложение.
 
-**Приложение:** https://ml-hw1-car-price-regression-mchmpbfxg38r3cxyutmq8z.streamlit.app
+**Приложение:** https://ml-hw1-car-price-regression-vnzopil9fmdjh3hdvrprw2.streamlit.app
 
 **Итог:** Ridge на логарифме цены, R2 на test 0.959, в пределах 10% от реальной цены попадает 48% прогнозов. В начале было 0.60 и 25%.
 
